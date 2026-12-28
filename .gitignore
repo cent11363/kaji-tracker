@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+private
+.DS_Store
+.env*
+*.log
+.firebase
